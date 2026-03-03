@@ -427,7 +427,7 @@ spec:
         - --webhook-cert-path=/tmp/k8s-webhook-server/serving-certs
         command:
         - /manager
-        image: ghcr.io/appscodeci/kubebuilder-2026:0.0.1
+        image: controller:latest
         livenessProbe:
           httpGet:
             path: /healthz

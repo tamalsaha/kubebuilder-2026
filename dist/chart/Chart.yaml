@@ -1,0 +1,14 @@
+apiVersion: v2
+name: kubebuilder-2026
+description: A Helm chart to distribute kubebuilder-2026
+type: application
+
+version: 0.1.0
+appVersion: "0.1.0"
+
+keywords:
+  - kubernetes
+  - operator
+
+annotations:
+  kubebuilder.io/generated-by: kubebuilder
